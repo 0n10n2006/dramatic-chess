@@ -1,0 +1,11 @@
+{
+  "name": "dramatic-chess",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "node fetch.js",
+    "start": "cd app && exec node server/index.ts"
+  }
+}
