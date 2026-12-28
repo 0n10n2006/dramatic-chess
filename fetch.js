@@ -3,7 +3,7 @@ import { execSync } from 'node:child_process';
 import fs from 'node:fs';
 
 const repo = '0n10n2006/3d-chess';
-const ref = '2da9aa9659d34fde8390332dfc26e74a88f2e653';
+const ref = '927ac23e2577a07ab4d915f4dbcead038242fcda';
 
 const res = await fetch(`https://codeload.github.com/${repo}/tar.gz/${ref}`);
 if (!res.ok) throw new Error(`Source download failed: ${res.status}`);
